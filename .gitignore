@@ -1,0 +1,12 @@
+.DS_Store
+.vscode/
+*.wav
+*.mp3
+*.aif
+*.flac
+*.m4a
+*.mov
+*.mp4
+exports/
+renders/
+.cache/
